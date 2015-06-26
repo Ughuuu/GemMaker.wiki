@@ -141,4 +141,3 @@ class TransformComponent{
 	Vector2 scale;
 }
 ```
-##[back](https://bitbucket.org/ughuuu/ngeen/wiki/Home)
